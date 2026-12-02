@@ -1,10 +1,11 @@
 import express from 'express';
-import { handleTextUpload } from '../../../middleware/upload.js';
-import { queryAssistantValidation } from '../../shared/validation/rag.validation.js';
+import { handleTextUpload } from '../../../Middleware/upload.js';
+ import { queryAssistantValidation } from '../../shared/validation/rag.validation.js';
 import {
   getMysqlController,
   postMysqlController,
 } from '../controller/mysql.controller.js';
+import { app } from '../../../../index.js';
 
 const router = express.Router();
 
@@ -12,12 +13,13 @@ const router = express.Router();
  * @route POST /api/mysql
  * @desc Upload a .txt file, chunk, embed, and store in MySQL
  */
-router.post('/',  postMysqlController);
+router.post('/',handleTextUpload,  postMysqlController);
 
-/**
- * @route GET /api/mysql
- * @desc Query the MySQL RAG assistant
- */
-router.get('/', queryAssistantValidation, getMysqlController);
+// /**
+//  * @route GET /api/mysql
+//  * @desc Query the MySQL RAG assistant
+//  */
+// router.get('/', queryAssistantValidation, getMysqlController);
 
 export default router;
+// app.use(mainRoutetr);
