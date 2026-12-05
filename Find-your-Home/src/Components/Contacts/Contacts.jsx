@@ -1,4 +1,4 @@
-import doyou from "../../assets/photos/do.png";
+import doYouHaveQuestionsImg from "../../assets/photos/do.png";
 import chatLive from "../../assets/photos/Chat live with our support team.png";
 import browseFaq from "../../assets/photos/Browse our FAQ.png";
 import emailInput from"../../assets/photos/Enter your email address....png";
@@ -18,7 +18,7 @@ export default function HelpFooter() {
     <div>
       
       <div className="flex flex-col items-center bg-white px-6 py-16">
-        <img src={doyou} alt="Do you have any questions? Get help from us" className="w-72 md:w-96" />
+        <img src={doYouHaveQuestionsImg} alt="Do you have any questions? Get help from us" className="w-72 md:w-96" />
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-8">
           <img src={chatLive} alt="Chat live with our support team" className="h-5 w-auto" />
