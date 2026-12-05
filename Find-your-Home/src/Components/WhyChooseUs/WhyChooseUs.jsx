@@ -1,7 +1,7 @@
 
 import maskGroup from '../../assets/photos/mask Group.png';
 import help from '../../assets/photos/We Help You To Find Your Dream Home.png';
-import group8  from '../../assets/photos/Group 8.png';
+import group8  from '../../assets/photos/Group-8.png';
 import group9  from '../../assets/photos/Group 9.png';
 import group10  from '../../assets/photos/Group 10.png';
 import why from '../../assets/photos/Why Choose Us.png';
