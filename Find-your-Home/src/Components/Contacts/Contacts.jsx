@@ -1,7 +1,7 @@
 import doYouHaveQuestionsImg from "../../assets/photos/do.png";
 import chatLive from "../../assets/photos/Chat live with our support team.png";
 import browseFaq from "../../assets/photos/Browse our FAQ.png";
-import emailInputPlaceholderImg from"../../assets/photos/Enter your email address....png";
+import emailInputPlaceholderImage from"../../assets/photos/Enter your email address....png";
 import submit from "../../assets/photos/Group 20.png";
 
 import logo from "../../assets/photos/logo-1.png";
@@ -15,7 +15,7 @@ import ourSocial from "../../assets/photos/Group 21.png";
 
 export default function HelpFooter() {
   return (
-    <div>
+    <>
       
       <div className="flex flex-col items-center bg-white px-6 py-16">
         <img src={doYouHaveQuestionsImg} alt="Do you have any questions? Get help from us" className="w-72 md:w-96" />
@@ -27,7 +27,7 @@ export default function HelpFooter() {
 
        <div className="mt-10 flex w-full max-w-md flex-row items-center justify-center gap-3">
   <div className="flex h-10 flex-1 items-center rounded-md bg-[#dec8bb] px-4 shadow-md">
-    <img src={emailInputPlaceholderImg} alt="Enter your email address" className="h-4 w-auto" />
+    <img src={emailInputPlaceholderImage} alt="Enter your email address" className="h-4 w-auto" />
   </div>
   <img src={submit} alt="Submit" className="h-10 w-auto rounded-md" />
 </div>
@@ -53,7 +53,7 @@ export default function HelpFooter() {
 
   </div>
 </div>
-      </div>
-    
+
+    </>
   );
 }
