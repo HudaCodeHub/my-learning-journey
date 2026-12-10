@@ -1,9 +1,9 @@
 
-import logo from "../../assets/photos/logo.png";
-import group1 from "../../assets/photos/group 1.png";
-import search from"../../assets/photos/search.png";
-import user from "../../assets/photos/user.png";
-import group2 from "../../assets/photos/group 2.png";
+import logo from "../../assets/Photos/logo.png";
+import group1 from "../../assets/Photos/Group 1.png";
+import search from "../../assets/Photos/search.png";
+import user from "../../assets/Photos/user.png";
+import group2 from "../../assets/Photos/Group 2.png";
 
 const Navbar = () => {
   return (

@@ -1,8 +1,8 @@
 
-import our from '../../assets/photos/Our Popular Residences.png';
-import frame5 from '../../assets/photos/Frame 5.png';
-import frame6 from '../../assets/photos/Frame 6.png';
-import frame7 from '../../assets/photos/Frame 7.png';
+import our from '../../assets/Photos/Our Popular Residences.png';
+import frame5 from '../../assets/Photos/Frame 5.png';
+import frame6 from '../../assets/Photos/Frame 6.png';
+import frame7 from '../../assets/Photos/Frame 7.png';
 
  const  Popular = () => {
   return (
