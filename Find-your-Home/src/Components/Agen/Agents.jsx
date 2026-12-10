@@ -1,10 +1,10 @@
 
-import what from '../../assets/photos/What People Say About Dwello.png';
-import frame8 from '../../assets/photos/Frame 8.png';
-import frame9 from '../../assets/photos/Frame 9.png';
-import frame10 from '../../assets/photos/Frame 10.png';
-import group18 from '../../assets/photos/Group 18.png';
-import group19 from '../../assets/photos/Group 19.png';
+import what from '../../assets/Photos/What People Say About Dwello.png';
+import frame8 from '../../assets/Photos/Frame 8.png';
+import frame9 from '../../assets/Photos/Frame 9.png';
+import frame10 from '../../assets/Photos/Frame 10.png';
+import group18 from '../../assets/Photos/Group 18.png';
+import group19 from '../../assets/Photos/Group 19.png';
 
 
 const Agents = () => {

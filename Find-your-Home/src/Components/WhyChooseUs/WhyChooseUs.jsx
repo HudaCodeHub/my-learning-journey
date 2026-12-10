@@ -1,16 +1,16 @@
 
-import maskGroup from '../../assets/photos/mask Group.png';
-import help from '../../assets/photos/We Help You To Find Your Dream Home.png';
-import group8  from '../../assets/photos/Group-8.png';
-import group9  from '../../assets/photos/Group 9.png';
-import group10  from '../../assets/photos/Group 10.png';
-import why from '../../assets/photos/Why Choose Us.png';
-import frame1 from '../../assets/photos/Frame 1.png';
-import frame2 from '../../assets/photos/Frame 2.png';
-import frame3 from '../../assets/photos/Frame 3.png';
-import frame4 from '../../assets/photos/Frame 4.png';
-import From from '../../assets/photos/From.png';
-import Elevate from '../../assets/photos/Elevate.png';
+import maskGroup from '../../assets/Photos/mask Group.png';
+import help from '../../assets/Photos/We Help You To Find Your Dream Home.png';
+import group8  from '../../assets/Photos/Group 8.png';
+import group9  from '../../assets/Photos/Group 9.png';
+import group10  from '../../assets/Photos/Group 10.png';
+import why from '../../assets/Photos/Why Choose Us.png';
+import frame1 from '../../assets/Photos/Frame 1.png';
+import frame2 from '../../assets/Photos/Frame 2.png';
+import frame3 from '../../assets/Photos/Frame 3.png';
+import frame4 from '../../assets/Photos/Frame 4.png';
+import From from '../../assets/Photos/From.png';
+import Elevate from '../../assets/Photos/Elevate.png';
 
 const WhyChooseUs = () => {
   return (
