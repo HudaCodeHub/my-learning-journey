@@ -1,10 +1,10 @@
 
-import group3 from '../../assets/photos/Group 3.png';
-import maskGroup from "../../assets/photos/hero image 1.png"
-import group4 from '../../assets/photos/Group 4.png';
-import group5 from '../../assets/photos/Group 5.png';
-import group6 from '../../assets/photos/Group 6.png';
-import group7 from '../../assets/photos/Group 7.png';
+import group3 from '../../assets/Photos/Group 3.png';
+import maskGroup from "../../assets/Photos/hero image 1.png"
+import group4 from '../../assets/Photos/Group 4.png';
+import group5 from '../../assets/Photos/Group 5.png';
+import group6 from '../../assets/Photos/Group 6.png';
+import group7 from '../../assets/Photos/Group 7.png';
 
 
 const Hero = () => {
@@ -12,8 +12,8 @@ const Hero = () => {
     <section className="relative flex h-screen w-full flex-col overflow-hidden bg-[#FFF7F2]">
       
       
-
       
+  
       <div className="relative mb-20 min-h-0 flex-1">
         <img
           src={maskGroup}

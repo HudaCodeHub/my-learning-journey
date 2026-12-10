@@ -1,16 +1,16 @@
-import doYouHaveQuestionsImg from "../../assets/photos/do.png";
-import chatLive from "../../assets/photos/Chat live with our support team.png";
-import browseFaq from "../../assets/photos/Browse our FAQ.png";
-import emailInputPlaceholderImage from"../../assets/photos/Enter your email address....png";
-import submit from "../../assets/photos/Group 20.png";
+import doYouHaveQuestionsImg from "../../assets/Photos/Do.png";
+import chatLive from "../../assets/Photos/Chat live with our support team.png";
+import browseFaq from "../../assets/Photos/Browse our FAQ.png";
+import emailInputPlaceholderImage from "../../assets/Photos/Enter your email address....png";
+import submit from "../../assets/Photos/Group 20.png";
 
-import logo from "../../assets/photos/logo-1.png";
-import tagline from "../../assets/photos/Bringing you closer to your dream home, one click at a time..png";
+import logo from "../../assets/Photos/logo-1.png";
+import tagline from "../../assets/Photos/Bringing you closer to your dream home, one click at a time..png";
 
-import about from "../../assets/photos/Group 24.png";
-import support from "../../assets/photos/Group 23.png";
-import findUs from  "../../assets/photos/Group 22.png";
-import ourSocial from "../../assets/photos/Group 21.png";
+import about from "../../assets/Photos/Group 24.png";
+import support from "../../assets/Photos/Group 23.png";
+import findUs from  "../../assets/Photos/Group 22.png";
+import ourSocial from "../../assets/Photos/Group 21.png";
 
 
 export default function HelpFooter() {
