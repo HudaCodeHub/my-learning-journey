@@ -1,5 +1,5 @@
-import pic from "../../assets/picture.png";
-import poly from "../../assets/Photos/Polygon 1.png";
+import pic from "../../assets/Photos/portfolio website design templates (Community) (2)/IMG_20220619_150816-removebg-preview 1.png";
+import poly from "../../assets/Photos/Polygon 1.png"
 import c3 from "../../assets/Photos/complite project (3).png";
 import c2 from "../../assets/Photos/complite project (2).png";
 import c1 from "../../assets/Photos/complite project (1).png";
